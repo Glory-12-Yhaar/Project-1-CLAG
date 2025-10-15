@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 1</title>
+    <link rel="stylesheet" href="project1.css">
+</head>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">CodingNepal</div>
+            <i class="fa fa-times" onclick="hideMenu()"></i>
+            <button>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#" class="signin">Sign In</a></li>
+                <li><button href="#" class="signup-btn">Sign Up</button></li>
+            </ul>
+        </nav>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+    </header>
+
+    <main>
+        <section class="home">
+                <div class="image">
+                    <img src="IMG-20250817-WA0046-removebg-preview.png" alt="Mobile App Development">
+                </div>
+            <div class="text">
+                <h1>Mobile App Development.</h1>
+                <p class="subtext">
+                    Join us in the exciting world of programming and turn your ideas<br>
+                    into reality. Unlock the world of endless possibilities -learn to<br>
+                    code and shape the digital future with us.
+                </p>
+            
+
+                <div class="buttons">
+                    <button href="#" class="join-btn">Join Now</button>
+                    <button href="#" class="learn-btn">Learn More</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        var navlinks = document.getElementById("navlinks");
+
+        function showMenu(){
+            navlinks.style.right = "0";
+        }
+        function hideMenu(){
+            navlinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
